@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Main</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body class="bg-slate-800">
+  <section  class="min-h-screen max-w-screen-md m-auto bg-[#F4F5F7]">
+    <header>
+      <nav class="flex justify-around items-center ">
+        <img class="w-16" src="assets/Group.png" alt="">
+        <div>
+          <h2 class="text-2xl font-bold">$     <span id="main-balance">450</span></h2>
+          <p class="border rounded p-1">available balance</p>
+        </div>
+        <button class="btn p-2">log out</button>
+      </nav>
+      <section class="mt-5">
+        <h1 class="text-2xl font-bold mb-2">🔥 Welcome to Payooo!</h1>
+        <p class="text-gray-950">Enjoy easy and convenient financial services with us. Cashout charge is low and </p>
+        <div class="cards-container grid grid-cols-3 gap-2 p-2">
+          <div id="add"  class="box border p-3 rounded-sm">
+            <img class="w-8 mx-auto" src="assets/wallet1.png" alt="">
+            <h3 class="text-xl font-semibold text-center mt-1">Add Money</h3>
+          </div>
+          <div id="cash" class="box border p-3 rounded-sm">
+            <img class="w-8 mx-auto" src="assets/wallet1.png" alt="">
+            <h3 class="text-xl font-semibold text-center mt-1">Cash Out</h3>
+          </div>
+          <div class="box border p-3 rounded-sm">
+            <img class="w-8 mx-auto" src="assets/wallet1.png" alt="">
+            <h3 class="text-xl font-semibold text-center mt-1">Add Money</h3>
+          </div>
+          <div class="box border p-3 rounded-sm">
+            <img class="w-8 mx-auto" src="assets/wallet1.png" alt="">
+            <h3 class="text-xl font-semibold text-center mt-1">Add Money</h3>
+          </div>
+          <div id="transection-box"  class="box border p-3 rounded-sm">
+            <img class="w-8 mx-auto" src="assets/wallet1.png" alt="">
+            <h3 class="text-xl font-semibold text-center mt-1 text-red-600">Transection History</h3>
+          </div>
+          <div class="box border p-3 rounded-sm">
+            <img class="w-8 mx-auto" src="assets/wallet1.png" alt="">
+            <h3 class="text-xl font-semibold text-center mt-1">Add Money</h3>
+          </div>
+        </div>
+
+        <section id="add-money">
+          <h2>Add Money</h2>
+          <div class="">
+            
+            <div class="hero-content flex-col lg:flex-row-reverse">
+              
+              <div class="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
+                <div class="card-body">
+
+                  <legend>Select Bank</legend>
+                  <select id="allbank" class="select">
+                    <option disabled selected>Select Bank</option>
+                    <option value="bkash">Bkash</option>
+                    <option value="nagad">Nagad</option>
+                    <option value="dbbl">DBBL</option>
+                  </select>
+                  <fieldset class="fieldset">
+                    <label class="fieldset-label">Number</label>
+                    <input value="01864566918" id="account-number" type="number" class="input" placeholder="Type your number" required />
+                    <label class="fieldset-label">Amount</label>
+                    <input  id="amount" type="number" class="input" placeholder="Type your Amount" required />
+                    <label class="fieldset-label">PIN</label>
+                    <input value="1234" id="pin" type="text" class="input" placeholder="PIN"  required/>
+                    <div><a class="link link-hover">Forgot password?</a></div>
+                    <button id="add-btn" class="btn btn-neutral mt-4 bg-blue-700 border-none">Add Money</button>
+                  </fieldset>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </section>
+
+      <!-- ei section sobar laste banaichi toogle korar jonno  -->
+       <section id="cash-out">
+        <h2>Cash Out</h2>
+        <fieldset class="fieldset">
+          <label class="fieldset-label">Number</label>
+          <input value="01864566918" id="account-number" type="number" class="input" placeholder="Type your number" required />
+          <label class="fieldset-label">Amount</label>
+          <input  id="cashAmount" type="number" class="input" placeholder="Type your Amount" required />
+          <label class="fieldset-label">PIN</label>
+          <input value="1234" id="cash-pin" type="text" class="input" placeholder="PIN"  required/>
+          <div><a class="link link-hover">Forgot password?</a></div>
+          <button id="cash-btn" class="btn btn-neutral mt-4 bg-blue-700 border-none">Cash Out</button>
+        </fieldset>
+       </section>
+       <!-- cash out section end heres -->
+
+       <!-- transection history section start  here  -->
+        <section id="transection-section">
+          <h1 class="text-center  text-3xl text-red-500 font-bold p-6">Transection History</h1>
+          <div id="transection-history"></div>
+        </section>
+        <!-- transection history end here  -->
+
+
+
+      </section>
+
+    </header>
+  </section>
+ <script src="script/addMoney.js"></script>
+ <script src="script/toogle.js"></script>
+ <script src="script/cashOut.js"></script>
+ <script src="script/utilities.js"></script>
+</body>
+</html>
+              
+
+
+
